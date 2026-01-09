@@ -1,2 +1,3 @@
 # college-demo
-My first repoo
+My first repo
+Author: Danish Maqbool
